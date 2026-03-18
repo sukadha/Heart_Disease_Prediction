@@ -1,0 +1,501 @@
+id,age,gender,chest_pain_type,resting_bp,cholesterol,fasting_blood_sugar,resting_ecg,max_heart_rate,exercise_angina,oldpeak,slope,thal,heart_disease
+47737,33,Male,Non-Anginal Pain,133,576,1,ST-T Wave Abnormality,90,Yes,4.0,Upsloping,Normal,1
+28174,25,Male,Typical Angina,122,514,0,Left Ventricular Hypertrophy,63,No,3.9,Downsloping,Normal,0
+4907,88,Male,Asymptomatic,92,456,1,Normal,202,No,1.3,Flat,Fixed Defect,1
+7187,48,Male,Typical Angina,97,396,1,Normal,191,No,1.9,Flat,Fixed Defect,0
+53982,79,Female,Non-Anginal Pain,107,402,0,Normal,98,No,6.0,Upsloping,Reversible Defect,1
+31882,58,Male,Atypical Angina,180,235,1,ST-T Wave Abnormality,97,No,3.1,Downsloping,Normal,1
+10437,68,Male,Non-Anginal Pain,119,589,0,Normal,69,No,3.2,Downsloping,Reversible Defect,1
+4265,73,Male,Typical Angina,83,543,0,Normal,77,Yes,5.8,Downsloping,Reversible Defect,1
+12021,43,Female,Non-Anginal Pain,166,210,0,ST-T Wave Abnormality,153,Yes,3.0,Upsloping,Fixed Defect,1
+22352,54,Female,Typical Angina,91,431,0,Normal,137,Yes,1.7,Flat,Normal,1
+49117,55,Female,Non-Anginal Pain,100,354,1,Normal,100,Yes,0.8,Downsloping,Fixed Defect,1
+44123,54,Female,Atypical Angina,143,227,1,Normal,150,No,5.8,Upsloping,Normal,1
+29206,65,Female,Non-Anginal Pain,86,362,0,Normal,121,Yes,1.0,Downsloping,Fixed Defect,1
+38346,26,Female,Asymptomatic,148,577,1,ST-T Wave Abnormality,107,No,4.4,Upsloping,Normal,1
+2897,20,Male,Non-Anginal Pain,103,284,1,Normal,68,Yes,0.7,Upsloping,Fixed Defect,1
+52156,66,Female,Typical Angina,138,260,1,ST-T Wave Abnormality,141,No,1.3,Downsloping,Fixed Defect,1
+13255,36,Female,Typical Angina,114,411,1,ST-T Wave Abnormality,88,No,0.4,Flat,Normal,0
+363,42,Female,Asymptomatic,91,547,1,Left Ventricular Hypertrophy,89,No,3.6,Flat,Normal,1
+42322,82,Female,Typical Angina,150,220,1,ST-T Wave Abnormality,171,Yes,4.9,Downsloping,Reversible Defect,1
+50195,88,Male,Asymptomatic,101,265,1,Left Ventricular Hypertrophy,127,No,6.1,Flat,Reversible Defect,1
+16411,44,Male,Atypical Angina,145,294,0,Left Ventricular Hypertrophy,107,No,2.6,Flat,Reversible Defect,1
+43371,63,Male,Non-Anginal Pain,126,345,0,Left Ventricular Hypertrophy,159,Yes,1.9,Upsloping,Fixed Defect,1
+51434,26,Female,Asymptomatic,106,281,0,ST-T Wave Abnormality,142,Yes,5.6,Downsloping,Reversible Defect,1
+15614,24,Male,Atypical Angina,156,499,0,Left Ventricular Hypertrophy,107,No,3.1,Downsloping,Reversible Defect,1
+417,45,Female,Non-Anginal Pain,85,520,1,Left Ventricular Hypertrophy,113,No,1.8,Flat,Fixed Defect,0
+13674,86,Female,Typical Angina,183,376,0,Normal,143,Yes,5.4,Upsloping,Fixed Defect,1
+22972,46,Female,Asymptomatic,159,345,1,ST-T Wave Abnormality,117,Yes,0.1,Downsloping,Normal,1
+16533,25,Female,Non-Anginal Pain,108,583,1,ST-T Wave Abnormality,110,No,4.1,Upsloping,Fixed Defect,1
+9323,90,Female,Non-Anginal Pain,120,579,0,Left Ventricular Hypertrophy,198,Yes,5.7,Downsloping,Normal,1
+31654,36,Male,Typical Angina,105,226,1,Left Ventricular Hypertrophy,118,Yes,6.0,Downsloping,Reversible Defect,1
+39143,33,Female,Atypical Angina,129,129,1,Left Ventricular Hypertrophy,64,Yes,2.8,Upsloping,Normal,1
+5237,69,Female,Atypical Angina,178,271,0,Left Ventricular Hypertrophy,154,Yes,4.9,Downsloping,Reversible Defect,1
+42233,44,Male,Typical Angina,194,133,0,Left Ventricular Hypertrophy,86,No,1.3,Flat,Reversible Defect,0
+49313,54,Female,Atypical Angina,105,277,1,Normal,197,Yes,5.0,Upsloping,Normal,1
+54427,68,Male,Asymptomatic,85,446,1,Normal,108,No,4.5,Flat,Normal,1
+39822,71,Male,Typical Angina,116,487,0,ST-T Wave Abnormality,199,Yes,6.5,Flat,Reversible Defect,1
+43654,85,Female,Asymptomatic,187,355,1,ST-T Wave Abnormality,103,No,6.4,Flat,Reversible Defect,1
+46160,42,Female,Non-Anginal Pain,172,447,0,ST-T Wave Abnormality,198,No,1.9,Flat,Reversible Defect,0
+29560,88,Female,Atypical Angina,133,209,1,ST-T Wave Abnormality,113,No,1.2,Flat,Fixed Defect,0
+3050,66,Male,Asymptomatic,111,266,1,Normal,116,No,2.5,Upsloping,Normal,1
+27003,28,Male,Non-Anginal Pain,193,109,1,ST-T Wave Abnormality,86,Yes,6.0,Downsloping,Reversible Defect,1
+52917,90,Male,Typical Angina,129,563,1,Normal,160,Yes,1.6,Flat,Normal,1
+29563,88,Male,Non-Anginal Pain,122,479,0,ST-T Wave Abnormality,169,No,1.2,Flat,Fixed Defect,0
+48273,22,Male,Typical Angina,196,508,0,ST-T Wave Abnormality,128,No,2.1,Upsloping,Normal,1
+52653,59,Male,Asymptomatic,102,413,1,ST-T Wave Abnormality,95,No,6.3,Flat,Reversible Defect,1
+8816,85,Male,Typical Angina,86,208,0,ST-T Wave Abnormality,138,Yes,2.7,Upsloping,Normal,1
+35903,28,Male,Non-Anginal Pain,164,121,0,ST-T Wave Abnormality,149,Yes,4.4,Upsloping,Reversible Defect,1
+46544,52,Male,Non-Anginal Pain,164,447,0,Normal,138,Yes,2.6,Upsloping,Normal,1
+46104,48,Male,Typical Angina,136,110,1,Left Ventricular Hypertrophy,129,Yes,5.8,Flat,Reversible Defect,1
+34176,70,Male,Non-Anginal Pain,152,406,1,Normal,62,No,4.6,Upsloping,Reversible Defect,1
+2367,31,Male,Non-Anginal Pain,154,132,1,Normal,119,Yes,1.5,Upsloping,Reversible Defect,1
+50409,47,Male,Atypical Angina,199,392,1,ST-T Wave Abnormality,74,Yes,4.7,Upsloping,Fixed Defect,1
+40593,36,Female,Asymptomatic,87,375,1,Left Ventricular Hypertrophy,181,Yes,5.3,Upsloping,Normal,1
+24587,76,Male,Atypical Angina,83,327,1,Normal,181,Yes,6.3,Upsloping,Reversible Defect,1
+43884,78,Female,Asymptomatic,147,492,1,Normal,183,Yes,2.0,Upsloping,Reversible Defect,1
+8711,40,Male,Atypical Angina,186,233,0,Left Ventricular Hypertrophy,83,Yes,4.8,Downsloping,Reversible Defect,1
+48171,75,Male,Non-Anginal Pain,92,458,0,ST-T Wave Abnormality,170,No,4.4,Upsloping,Reversible Defect,1
+24634,62,Female,Asymptomatic,90,413,0,Left Ventricular Hypertrophy,169,No,1.7,Downsloping,Reversible Defect,0
+17701,64,Female,Asymptomatic,180,102,0,Left Ventricular Hypertrophy,130,No,5.9,Downsloping,Reversible Defect,1
+964,70,Female,Non-Anginal Pain,172,466,1,Left Ventricular Hypertrophy,133,Yes,1.4,Flat,Fixed Defect,1
+53393,87,Female,Atypical Angina,107,375,1,Left Ventricular Hypertrophy,95,No,6.4,Flat,Fixed Defect,1
+48407,35,Male,Typical Angina,191,106,0,ST-T Wave Abnormality,82,Yes,1.2,Flat,Fixed Defect,0
+24056,67,Male,Atypical Angina,133,511,0,Normal,65,Yes,2.1,Upsloping,Fixed Defect,1
+24806,35,Female,Typical Angina,99,384,0,ST-T Wave Abnormality,79,No,5.3,Flat,Reversible Defect,0
+9338,39,Male,Atypical Angina,137,205,1,ST-T Wave Abnormality,191,Yes,3.6,Downsloping,Normal,1
+21445,88,Female,Non-Anginal Pain,179,102,1,Left Ventricular Hypertrophy,131,Yes,1.0,Flat,Fixed Defect,1
+3830,48,Female,Asymptomatic,81,141,0,ST-T Wave Abnormality,124,No,5.6,Flat,Fixed Defect,0
+3949,42,Female,Typical Angina,106,580,1,Left Ventricular Hypertrophy,201,Yes,2.6,Upsloping,Reversible Defect,1
+2469,40,Female,Non-Anginal Pain,157,436,1,Left Ventricular Hypertrophy,90,No,2.5,Downsloping,Normal,1
+20062,30,Male,Non-Anginal Pain,95,490,0,Left Ventricular Hypertrophy,105,Yes,0.9,Flat,Fixed Defect,0
+20183,33,Male,Asymptomatic,174,121,1,Normal,191,Yes,4.7,Flat,Fixed Defect,1
+51446,90,Male,Atypical Angina,153,437,1,Left Ventricular Hypertrophy,67,Yes,0.9,Flat,Reversible Defect,1
+49438,38,Female,Asymptomatic,145,202,1,ST-T Wave Abnormality,84,Yes,3.4,Upsloping,Fixed Defect,1
+12655,48,Male,Typical Angina,130,342,0,ST-T Wave Abnormality,143,Yes,2.1,Flat,Reversible Defect,1
+19289,51,Female,Atypical Angina,171,457,1,Normal,167,Yes,3.7,Flat,Fixed Defect,1
+14430,26,Female,Atypical Angina,167,311,1,Normal,187,No,4.8,Flat,Normal,1
+36669,88,Female,Asymptomatic,145,200,1,Left Ventricular Hypertrophy,151,No,5.6,Downsloping,Reversible Defect,1
+16553,40,Female,Typical Angina,108,278,0,Left Ventricular Hypertrophy,180,Yes,2.9,Downsloping,Fixed Defect,1
+51015,31,Female,Atypical Angina,123,343,0,Normal,134,Yes,3.3,Downsloping,Fixed Defect,1
+28200,79,Female,Asymptomatic,110,599,1,ST-T Wave Abnormality,175,No,5.8,Flat,Fixed Defect,1
+24659,49,Female,Asymptomatic,192,433,1,Left Ventricular Hypertrophy,103,Yes,1.7,Downsloping,Reversible Defect,1
+41410,64,Male,Atypical Angina,199,450,1,ST-T Wave Abnormality,177,No,1.6,Upsloping,Fixed Defect,1
+17700,42,Male,Atypical Angina,83,115,1,Left Ventricular Hypertrophy,81,No,6.2,Downsloping,Fixed Defect,0
+44933,20,Female,Asymptomatic,190,190,1,Left Ventricular Hypertrophy,180,No,6.1,Flat,Reversible Defect,1
+29623,53,Male,Non-Anginal Pain,185,216,0,Normal,126,Yes,4.0,Upsloping,Fixed Defect,1
+39700,60,Female,Typical Angina,149,145,1,ST-T Wave Abnormality,142,No,5.4,Flat,Normal,1
+47386,61,Female,Typical Angina,139,378,1,ST-T Wave Abnormality,88,Yes,2.4,Flat,Reversible Defect,1
+6525,61,Male,Asymptomatic,168,347,1,ST-T Wave Abnormality,198,No,0.9,Upsloping,Reversible Defect,1
+21998,71,Female,Atypical Angina,185,582,0,Left Ventricular Hypertrophy,88,No,4.7,Upsloping,Reversible Defect,1
+54123,23,Male,Non-Anginal Pain,187,349,0,Left Ventricular Hypertrophy,170,Yes,0.3,Flat,Fixed Defect,1
+47267,23,Male,Typical Angina,83,542,0,Left Ventricular Hypertrophy,194,No,0.7,Downsloping,Reversible Defect,0
+49525,34,Male,Asymptomatic,193,330,0,ST-T Wave Abnormality,198,Yes,0.1,Downsloping,Fixed Defect,1
+22835,36,Male,Atypical Angina,154,113,1,Normal,178,Yes,1.4,Flat,Fixed Defect,1
+349,58,Female,Asymptomatic,165,596,0,Normal,185,No,1.1,Flat,Fixed Defect,1
+3360,82,Male,Non-Anginal Pain,108,252,1,Normal,122,No,6.5,Flat,Normal,1
+608,42,Male,Atypical Angina,185,108,0,Left Ventricular Hypertrophy,138,No,3.7,Downsloping,Reversible Defect,0
+30153,50,Male,Non-Anginal Pain,94,244,1,Left Ventricular Hypertrophy,132,Yes,4.6,Flat,Fixed Defect,1
+33475,47,Female,Typical Angina,179,107,0,ST-T Wave Abnormality,184,No,0.6,Downsloping,Reversible Defect,0
+47425,70,Male,Atypical Angina,157,445,0,Left Ventricular Hypertrophy,154,No,1.1,Upsloping,Reversible Defect,1
+6144,75,Female,Typical Angina,86,441,1,Left Ventricular Hypertrophy,100,Yes,2.6,Downsloping,Fixed Defect,1
+11270,40,Female,Asymptomatic,198,199,1,ST-T Wave Abnormality,118,Yes,1.0,Downsloping,Reversible Defect,1
+35469,87,Female,Non-Anginal Pain,95,471,1,Normal,122,Yes,1.1,Downsloping,Reversible Defect,1
+9105,89,Male,Atypical Angina,124,525,0,ST-T Wave Abnormality,102,No,2.1,Upsloping,Reversible Defect,1
+41687,84,Female,Typical Angina,109,199,0,Normal,62,No,3.5,Downsloping,Fixed Defect,0
+38277,60,Male,Asymptomatic,183,435,1,ST-T Wave Abnormality,107,Yes,4.2,Downsloping,Fixed Defect,1
+39315,65,Female,Atypical Angina,107,396,0,Normal,174,No,1.9,Downsloping,Reversible Defect,0
+24266,82,Male,Atypical Angina,89,339,1,Left Ventricular Hypertrophy,140,No,3.9,Flat,Normal,1
+51552,86,Male,Asymptomatic,87,196,1,ST-T Wave Abnormality,191,No,2.4,Flat,Fixed Defect,1
+42599,43,Female,Typical Angina,105,391,1,Normal,82,Yes,3.6,Flat,Normal,1
+29869,66,Female,Non-Anginal Pain,89,125,1,Normal,64,Yes,0.7,Flat,Reversible Defect,1
+33562,25,Male,Atypical Angina,198,539,0,Normal,117,No,2.1,Upsloping,Normal,1
+50885,70,Female,Non-Anginal Pain,106,129,1,ST-T Wave Abnormality,114,Yes,1.2,Upsloping,Fixed Defect,1
+5938,74,Male,Non-Anginal Pain,134,350,1,Normal,91,No,6.5,Upsloping,Reversible Defect,1
+3214,74,Male,Typical Angina,106,209,1,Left Ventricular Hypertrophy,156,Yes,5.9,Downsloping,Normal,1
+41770,18,Male,Atypical Angina,106,268,1,Normal,127,Yes,1.9,Flat,Normal,1
+2716,58,Female,Non-Anginal Pain,143,382,1,ST-T Wave Abnormality,85,No,0.6,Downsloping,Fixed Defect,1
+40883,46,Male,Asymptomatic,90,136,0,ST-T Wave Abnormality,98,Yes,4.9,Flat,Fixed Defect,0
+42196,73,Female,Non-Anginal Pain,154,264,0,Normal,84,No,4.0,Downsloping,Fixed Defect,1
+10753,36,Female,Non-Anginal Pain,141,506,0,ST-T Wave Abnormality,157,Yes,3.1,Upsloping,Fixed Defect,1
+3992,73,Female,Asymptomatic,139,395,0,Left Ventricular Hypertrophy,138,Yes,5.7,Downsloping,Reversible Defect,1
+16357,51,Female,Atypical Angina,92,541,0,ST-T Wave Abnormality,187,Yes,0.4,Downsloping,Normal,1
+25292,54,Female,Asymptomatic,117,600,0,Left Ventricular Hypertrophy,148,Yes,4.7,Flat,Normal,1
+30856,72,Male,Non-Anginal Pain,171,512,0,Normal,129,No,6.3,Upsloping,Reversible Defect,1
+17944,35,Female,Atypical Angina,104,190,0,Left Ventricular Hypertrophy,166,No,3.5,Flat,Fixed Defect,0
+32748,26,Male,Non-Anginal Pain,177,577,1,ST-T Wave Abnormality,142,No,0.5,Downsloping,Fixed Defect,1
+28294,73,Male,Atypical Angina,166,127,1,ST-T Wave Abnormality,125,Yes,6.4,Downsloping,Fixed Defect,1
+33133,78,Female,Atypical Angina,156,394,0,Left Ventricular Hypertrophy,186,Yes,2.6,Flat,Fixed Defect,1
+19059,63,Male,Non-Anginal Pain,177,356,1,Left Ventricular Hypertrophy,79,No,1.6,Downsloping,Normal,1
+21711,60,Male,Typical Angina,194,393,0,Left Ventricular Hypertrophy,119,Yes,5.8,Upsloping,Reversible Defect,1
+45705,64,Female,Asymptomatic,81,444,1,ST-T Wave Abnormality,177,Yes,6.3,Flat,Normal,1
+25391,59,Male,Asymptomatic,93,462,0,Left Ventricular Hypertrophy,87,Yes,5.8,Upsloping,Fixed Defect,1
+6384,29,Female,Asymptomatic,183,428,1,Normal,159,No,5.2,Upsloping,Reversible Defect,1
+44448,48,Female,Atypical Angina,171,474,1,ST-T Wave Abnormality,87,Yes,1.3,Flat,Normal,1
+1611,58,Female,Typical Angina,184,206,1,Left Ventricular Hypertrophy,89,No,2.2,Flat,Normal,1
+52708,89,Female,Asymptomatic,129,384,0,Normal,112,Yes,3.0,Upsloping,Fixed Defect,1
+35755,83,Male,Atypical Angina,127,108,0,ST-T Wave Abnormality,153,No,2.7,Downsloping,Normal,0
+24030,50,Male,Non-Anginal Pain,156,266,1,Left Ventricular Hypertrophy,113,Yes,4.3,Flat,Normal,1
+34504,45,Female,Asymptomatic,150,161,1,ST-T Wave Abnormality,82,Yes,0.2,Upsloping,Normal,1
+39901,52,Female,Non-Anginal Pain,122,389,1,Left Ventricular Hypertrophy,144,Yes,6.2,Flat,Fixed Defect,1
+26104,64,Male,Asymptomatic,190,322,0,Normal,167,No,2.9,Upsloping,Fixed Defect,1
+52346,61,Female,Asymptomatic,156,249,1,Normal,134,No,2.2,Upsloping,Reversible Defect,1
+2438,89,Male,Non-Anginal Pain,99,568,0,Normal,87,Yes,5.8,Flat,Normal,1
+17551,33,Male,Non-Anginal Pain,190,551,1,Normal,189,No,4.4,Upsloping,Fixed Defect,1
+44896,65,Female,Non-Anginal Pain,105,163,0,Left Ventricular Hypertrophy,163,No,3.2,Downsloping,Reversible Defect,0
+34450,68,Female,Typical Angina,177,108,1,Left Ventricular Hypertrophy,181,Yes,2.1,Flat,Normal,1
+36539,87,Female,Non-Anginal Pain,93,164,1,Left Ventricular Hypertrophy,107,No,2.5,Upsloping,Normal,1
+9390,30,Male,Asymptomatic,148,578,1,Left Ventricular Hypertrophy,108,Yes,0.1,Upsloping,Reversible Defect,1
+43796,68,Female,Non-Anginal Pain,197,560,0,Normal,132,Yes,1.8,Upsloping,Normal,1
+49062,37,Male,Asymptomatic,180,401,1,ST-T Wave Abnormality,89,No,6.0,Downsloping,Reversible Defect,1
+22981,80,Male,Typical Angina,114,274,0,ST-T Wave Abnormality,146,No,2.7,Downsloping,Reversible Defect,1
+28550,81,Female,Asymptomatic,95,387,1,Left Ventricular Hypertrophy,82,No,3.4,Downsloping,Reversible Defect,1
+50326,85,Male,Non-Anginal Pain,81,249,0,Normal,150,Yes,5.3,Upsloping,Reversible Defect,1
+4644,80,Female,Atypical Angina,81,280,1,Left Ventricular Hypertrophy,103,Yes,0.9,Upsloping,Reversible Defect,1
+52339,27,Female,Atypical Angina,86,200,1,ST-T Wave Abnormality,105,No,2.1,Upsloping,Reversible Defect,0
+41267,77,Male,Typical Angina,190,570,0,Left Ventricular Hypertrophy,125,Yes,2.6,Flat,Reversible Defect,1
+30202,76,Female,Typical Angina,93,108,1,ST-T Wave Abnormality,119,No,3.0,Upsloping,Fixed Defect,1
+54092,29,Male,Non-Anginal Pain,146,558,0,ST-T Wave Abnormality,141,No,3.8,Downsloping,Normal,1
+39018,67,Female,Asymptomatic,90,298,1,ST-T Wave Abnormality,190,Yes,2.5,Downsloping,Normal,1
+31801,24,Female,Asymptomatic,123,541,1,Normal,154,No,2.0,Upsloping,Reversible Defect,0
+25969,51,Male,Asymptomatic,143,228,0,ST-T Wave Abnormality,88,Yes,0.8,Upsloping,Reversible Defect,1
+8131,23,Male,Asymptomatic,190,135,0,ST-T Wave Abnormality,100,Yes,2.7,Flat,Normal,1
+12722,56,Female,Non-Anginal Pain,114,234,1,ST-T Wave Abnormality,97,Yes,1.1,Upsloping,Normal,1
+19673,38,Female,Asymptomatic,111,167,1,Normal,165,Yes,5.8,Downsloping,Fixed Defect,1
+10708,72,Male,Typical Angina,145,452,1,ST-T Wave Abnormality,182,Yes,4.1,Upsloping,Normal,1
+28368,47,Female,Asymptomatic,199,425,1,ST-T Wave Abnormality,121,Yes,5.5,Upsloping,Reversible Defect,1
+20864,73,Male,Non-Anginal Pain,187,593,0,Left Ventricular Hypertrophy,94,No,2.0,Downsloping,Normal,1
+10995,68,Female,Atypical Angina,83,558,1,Left Ventricular Hypertrophy,172,No,1.2,Downsloping,Normal,1
+46455,80,Male,Typical Angina,135,108,1,Normal,157,Yes,1.2,Upsloping,Reversible Defect,1
+34611,78,Male,Non-Anginal Pain,186,478,1,ST-T Wave Abnormality,149,No,1.1,Flat,Fixed Defect,1
+3754,50,Male,Typical Angina,184,330,1,Left Ventricular Hypertrophy,193,Yes,3.8,Downsloping,Fixed Defect,1
+49089,45,Female,Asymptomatic,156,121,0,Left Ventricular Hypertrophy,90,Yes,3.5,Flat,Fixed Defect,1
+9597,81,Male,Typical Angina,152,145,1,ST-T Wave Abnormality,148,Yes,3.9,Downsloping,Fixed Defect,1
+12958,45,Male,Atypical Angina,121,462,1,Normal,79,Yes,5.4,Flat,Fixed Defect,1
+4073,64,Female,Typical Angina,96,591,1,ST-T Wave Abnormality,173,No,3.1,Upsloping,Reversible Defect,1
+5333,76,Male,Typical Angina,90,132,0,Normal,188,Yes,2.6,Flat,Reversible Defect,1
+18436,42,Male,Typical Angina,189,577,1,Left Ventricular Hypertrophy,180,No,2.6,Upsloping,Fixed Defect,1
+10262,25,Female,Non-Anginal Pain,85,281,0,Normal,162,No,0.8,Upsloping,Reversible Defect,0
+32115,76,Female,Non-Anginal Pain,119,314,1,Normal,107,No,6.3,Downsloping,Reversible Defect,1
+34318,33,Female,Typical Angina,80,391,1,ST-T Wave Abnormality,164,No,0.8,Flat,Normal,0
+20016,89,Female,Asymptomatic,86,225,1,Normal,96,Yes,4.1,Downsloping,Fixed Defect,1
+20348,83,Male,Non-Anginal Pain,168,454,0,Left Ventricular Hypertrophy,176,No,3.1,Flat,Fixed Defect,1
+42126,72,Male,Atypical Angina,172,181,1,Left Ventricular Hypertrophy,96,No,5.6,Upsloping,Reversible Defect,1
+24692,25,Female,Atypical Angina,190,430,0,Left Ventricular Hypertrophy,193,Yes,4.6,Downsloping,Normal,1
+42529,88,Female,Non-Anginal Pain,145,481,1,Normal,145,Yes,3.3,Upsloping,Normal,1
+31075,39,Female,Non-Anginal Pain,106,323,0,ST-T Wave Abnormality,108,No,0.0,Flat,Fixed Defect,0
+45000,22,Male,Asymptomatic,145,584,0,Left Ventricular Hypertrophy,67,No,4.2,Upsloping,Fixed Defect,1
+48936,83,Female,Typical Angina,144,135,1,ST-T Wave Abnormality,97,Yes,1.0,Upsloping,Reversible Defect,1
+39749,46,Female,Asymptomatic,175,453,0,ST-T Wave Abnormality,90,Yes,1.0,Downsloping,Fixed Defect,1
+50356,24,Male,Atypical Angina,140,211,1,Left Ventricular Hypertrophy,71,No,5.6,Flat,Fixed Defect,0
+20732,75,Female,Typical Angina,196,395,0,ST-T Wave Abnormality,75,No,5.5,Flat,Reversible Defect,1
+25001,84,Male,Atypical Angina,155,378,1,Left Ventricular Hypertrophy,104,No,4.6,Upsloping,Normal,1
+53956,79,Male,Atypical Angina,163,532,1,Left Ventricular Hypertrophy,156,Yes,6.0,Upsloping,Reversible Defect,1
+18232,63,Female,Non-Anginal Pain,144,556,0,ST-T Wave Abnormality,196,No,0.0,Downsloping,Reversible Defect,1
+14754,19,Female,Non-Anginal Pain,171,262,0,ST-T Wave Abnormality,155,Yes,5.0,Downsloping,Reversible Defect,1
+24630,36,Male,Atypical Angina,86,239,0,Left Ventricular Hypertrophy,64,Yes,3.3,Upsloping,Normal,0
+18752,84,Male,Atypical Angina,189,248,0,Left Ventricular Hypertrophy,147,No,1.4,Flat,Fixed Defect,1
+54015,70,Male,Typical Angina,90,220,1,Left Ventricular Hypertrophy,69,Yes,4.9,Upsloping,Reversible Defect,1
+51238,35,Male,Atypical Angina,110,363,1,Normal,134,No,6.0,Flat,Fixed Defect,1
+52042,67,Male,Non-Anginal Pain,97,391,0,Left Ventricular Hypertrophy,139,No,1.7,Downsloping,Normal,0
+20453,74,Female,Atypical Angina,169,370,0,ST-T Wave Abnormality,174,Yes,2.1,Downsloping,Normal,1
+7455,64,Female,Non-Anginal Pain,82,480,1,Normal,120,Yes,2.3,Downsloping,Normal,1
+44382,66,Female,Asymptomatic,103,572,0,ST-T Wave Abnormality,62,No,2.7,Flat,Reversible Defect,1
+36157,57,Female,Typical Angina,117,514,0,Left Ventricular Hypertrophy,180,Yes,5.7,Upsloping,Normal,1
+1375,26,Female,Asymptomatic,131,296,0,Normal,120,Yes,0.0,Downsloping,Fixed Defect,0
+48002,28,Male,Asymptomatic,150,266,1,Normal,174,No,0.2,Flat,Normal,1
+7998,48,Female,Asymptomatic,146,332,1,Left Ventricular Hypertrophy,191,No,3.1,Downsloping,Reversible Defect,1
+25252,49,Female,Atypical Angina,115,481,0,Left Ventricular Hypertrophy,202,Yes,4.8,Upsloping,Reversible Defect,1
+34573,29,Female,Non-Anginal Pain,129,268,0,Normal,181,No,0.9,Downsloping,Fixed Defect,0
+50695,80,Female,Non-Anginal Pain,198,162,1,ST-T Wave Abnormality,116,Yes,6.0,Downsloping,Normal,1
+53223,52,Female,Typical Angina,90,109,1,Normal,68,No,6.3,Upsloping,Fixed Defect,1
+15378,47,Female,Atypical Angina,162,588,0,Normal,62,No,3.6,Downsloping,Normal,1
+39790,68,Female,Non-Anginal Pain,103,190,0,Normal,68,No,1.5,Flat,Normal,0
+44923,45,Female,Asymptomatic,177,464,0,ST-T Wave Abnormality,103,Yes,4.1,Flat,Reversible Defect,1
+41326,76,Male,Non-Anginal Pain,141,545,0,Left Ventricular Hypertrophy,183,No,3.3,Downsloping,Fixed Defect,1
+20518,41,Female,Atypical Angina,190,581,1,Normal,196,No,2.9,Downsloping,Fixed Defect,1
+17596,24,Male,Typical Angina,91,353,0,Left Ventricular Hypertrophy,92,Yes,1.6,Downsloping,Normal,0
+43181,64,Male,Asymptomatic,154,167,1,Normal,137,No,6.5,Downsloping,Normal,1
+41933,34,Male,Atypical Angina,175,436,0,Left Ventricular Hypertrophy,147,Yes,0.1,Flat,Reversible Defect,1
+45497,74,Female,Atypical Angina,129,387,0,ST-T Wave Abnormality,166,Yes,1.7,Upsloping,Fixed Defect,1
+19435,46,Female,Non-Anginal Pain,171,389,0,Left Ventricular Hypertrophy,129,Yes,6.2,Upsloping,Fixed Defect,1
+22238,81,Female,Typical Angina,98,198,1,Normal,171,No,0.8,Flat,Normal,0
+34202,18,Male,Atypical Angina,104,112,0,Left Ventricular Hypertrophy,161,No,1.7,Downsloping,Fixed Defect,0
+22186,28,Male,Non-Anginal Pain,174,502,0,Left Ventricular Hypertrophy,114,No,5.6,Downsloping,Fixed Defect,1
+15763,58,Male,Atypical Angina,139,514,1,Left Ventricular Hypertrophy,188,Yes,5.9,Downsloping,Reversible Defect,1
+12506,23,Male,Asymptomatic,168,390,1,Normal,181,No,1.9,Upsloping,Normal,1
+5584,35,Female,Non-Anginal Pain,157,106,0,ST-T Wave Abnormality,65,No,2.1,Upsloping,Fixed Defect,0
+47520,62,Female,Non-Anginal Pain,192,137,0,Normal,192,Yes,0.2,Flat,Reversible Defect,1
+46580,68,Male,Atypical Angina,140,223,1,Left Ventricular Hypertrophy,64,Yes,5.8,Downsloping,Normal,1
+46011,67,Female,Atypical Angina,144,158,1,Normal,109,No,5.3,Downsloping,Normal,1
+20585,64,Male,Typical Angina,137,196,0,Normal,188,Yes,0.5,Downsloping,Reversible Defect,0
+15624,21,Male,Asymptomatic,147,268,0,Left Ventricular Hypertrophy,148,Yes,4.3,Downsloping,Reversible Defect,1
+14433,84,Female,Atypical Angina,143,551,1,Normal,74,Yes,5.9,Downsloping,Fixed Defect,1
+12607,47,Male,Typical Angina,142,499,0,Left Ventricular Hypertrophy,105,No,1.9,Flat,Fixed Defect,0
+16890,53,Female,Non-Anginal Pain,84,575,1,ST-T Wave Abnormality,157,No,3.8,Flat,Normal,1
+6917,21,Male,Asymptomatic,114,407,0,Left Ventricular Hypertrophy,101,Yes,5.5,Flat,Normal,1
+23286,66,Male,Typical Angina,115,227,0,Left Ventricular Hypertrophy,72,No,0.4,Downsloping,Normal,0
+4678,61,Male,Non-Anginal Pain,190,564,1,ST-T Wave Abnormality,165,Yes,3.2,Flat,Reversible Defect,1
+29747,84,Female,Typical Angina,196,259,1,Normal,197,No,5.9,Flat,Reversible Defect,1
+34761,29,Male,Atypical Angina,136,230,1,Normal,63,No,5.3,Downsloping,Reversible Defect,0
+21617,80,Female,Non-Anginal Pain,85,562,0,ST-T Wave Abnormality,153,Yes,3.6,Flat,Reversible Defect,1
+45763,59,Female,Typical Angina,187,347,0,Normal,189,No,2.3,Upsloping,Fixed Defect,1
+670,52,Female,Atypical Angina,96,555,1,Left Ventricular Hypertrophy,158,No,6.4,Flat,Fixed Defect,1
+35895,88,Male,Non-Anginal Pain,86,169,1,Normal,130,Yes,0.4,Upsloping,Normal,1
+32383,34,Female,Non-Anginal Pain,161,583,1,ST-T Wave Abnormality,129,Yes,3.1,Upsloping,Fixed Defect,1
+16632,30,Male,Atypical Angina,136,523,1,Left Ventricular Hypertrophy,165,No,0.5,Upsloping,Reversible Defect,0
+24464,71,Female,Typical Angina,84,296,1,ST-T Wave Abnormality,81,Yes,3.9,Flat,Normal,1
+20890,39,Male,Typical Angina,171,270,0,Left Ventricular Hypertrophy,181,Yes,0.1,Upsloping,Normal,1
+20626,55,Male,Typical Angina,115,353,0,Left Ventricular Hypertrophy,73,No,1.9,Downsloping,Normal,0
+44214,87,Male,Atypical Angina,177,588,1,ST-T Wave Abnormality,200,Yes,3.2,Flat,Fixed Defect,1
+15493,41,Male,Typical Angina,151,465,1,ST-T Wave Abnormality,144,No,4.3,Flat,Fixed Defect,1
+7107,47,Female,Non-Anginal Pain,177,140,0,Left Ventricular Hypertrophy,197,No,2.3,Upsloping,Fixed Defect,0
+12711,40,Male,Atypical Angina,101,380,1,ST-T Wave Abnormality,60,No,2.8,Upsloping,Normal,1
+44501,53,Female,Non-Anginal Pain,167,194,0,Left Ventricular Hypertrophy,171,No,3.8,Flat,Normal,1
+4325,30,Male,Asymptomatic,139,539,1,Left Ventricular Hypertrophy,156,Yes,1.7,Upsloping,Normal,1
+6390,75,Female,Atypical Angina,166,148,0,Left Ventricular Hypertrophy,158,Yes,0.2,Upsloping,Fixed Defect,1
+11018,65,Female,Typical Angina,173,215,0,Normal,176,No,5.3,Downsloping,Normal,1
+53075,65,Male,Atypical Angina,189,248,1,Left Ventricular Hypertrophy,187,No,0.4,Upsloping,Normal,1
+31007,64,Male,Typical Angina,95,589,0,ST-T Wave Abnormality,175,No,4.8,Downsloping,Normal,1
+29136,60,Female,Typical Angina,103,105,0,Left Ventricular Hypertrophy,112,Yes,3.3,Downsloping,Normal,1
+45116,32,Female,Atypical Angina,141,338,1,Left Ventricular Hypertrophy,67,Yes,5.5,Upsloping,Fixed Defect,1
+38805,55,Male,Asymptomatic,129,305,0,ST-T Wave Abnormality,136,No,0.9,Downsloping,Fixed Defect,0
+54407,85,Female,Non-Anginal Pain,98,572,1,ST-T Wave Abnormality,122,Yes,5.4,Upsloping,Normal,1
+46646,61,Female,Atypical Angina,159,301,0,Left Ventricular Hypertrophy,171,No,1.6,Flat,Fixed Defect,1
+50869,65,Male,Typical Angina,129,594,0,ST-T Wave Abnormality,117,No,3.2,Downsloping,Reversible Defect,1
+31949,43,Male,Asymptomatic,185,467,1,Normal,164,No,1.3,Upsloping,Fixed Defect,1
+16777,65,Female,Asymptomatic,186,235,0,Normal,151,Yes,6.2,Flat,Normal,1
+3202,48,Female,Non-Anginal Pain,182,596,0,Normal,167,No,5.8,Upsloping,Normal,1
+1041,66,Female,Non-Anginal Pain,146,110,1,Normal,186,Yes,3.2,Downsloping,Reversible Defect,1
+18567,89,Male,Typical Angina,166,176,1,Normal,139,No,6.3,Upsloping,Normal,1
+6723,57,Female,Atypical Angina,170,248,0,Left Ventricular Hypertrophy,69,Yes,5.8,Upsloping,Normal,1
+16099,28,Female,Atypical Angina,178,334,0,Left Ventricular Hypertrophy,177,No,5.3,Flat,Normal,1
+43875,33,Male,Typical Angina,135,109,1,Left Ventricular Hypertrophy,100,No,2.1,Downsloping,Normal,0
+5262,43,Female,Atypical Angina,143,220,1,Left Ventricular Hypertrophy,165,Yes,0.8,Downsloping,Fixed Defect,1
+33863,86,Female,Atypical Angina,80,461,0,Normal,60,Yes,2.6,Upsloping,Normal,1
+32344,64,Male,Non-Anginal Pain,162,541,1,ST-T Wave Abnormality,60,Yes,0.1,Upsloping,Fixed Defect,1
+35921,87,Male,Non-Anginal Pain,193,345,1,Normal,136,No,3.9,Downsloping,Normal,1
+276,40,Male,Non-Anginal Pain,176,399,1,ST-T Wave Abnormality,145,No,0.2,Upsloping,Fixed Defect,1
+221,32,Female,Non-Anginal Pain,114,497,1,ST-T Wave Abnormality,103,Yes,1.5,Upsloping,Reversible Defect,1
+18954,66,Male,Atypical Angina,196,554,1,Left Ventricular Hypertrophy,100,Yes,0.1,Downsloping,Reversible Defect,1
+36035,37,Female,Non-Anginal Pain,133,116,1,Normal,93,Yes,3.7,Upsloping,Normal,1
+21742,27,Male,Asymptomatic,161,581,0,Normal,193,Yes,4.8,Upsloping,Normal,1
+10070,28,Male,Typical Angina,169,500,0,Left Ventricular Hypertrophy,137,Yes,3.0,Upsloping,Normal,1
+42194,62,Male,Asymptomatic,121,188,1,Normal,194,No,3.3,Downsloping,Fixed Defect,1
+29800,19,Male,Non-Anginal Pain,141,447,1,ST-T Wave Abnormality,148,No,0.3,Downsloping,Fixed Defect,1
+10400,83,Female,Typical Angina,158,421,0,ST-T Wave Abnormality,70,Yes,1.6,Downsloping,Fixed Defect,1
+50160,56,Female,Atypical Angina,114,421,0,Normal,161,Yes,1.8,Flat,Reversible Defect,1
+4945,21,Female,Typical Angina,122,106,0,Left Ventricular Hypertrophy,168,No,1.3,Downsloping,Normal,0
+40679,41,Female,Asymptomatic,102,509,1,ST-T Wave Abnormality,65,Yes,5.2,Upsloping,Normal,1
+40278,37,Male,Asymptomatic,98,593,0,Normal,83,Yes,0.9,Downsloping,Reversible Defect,0
+10408,77,Male,Non-Anginal Pain,122,109,1,ST-T Wave Abnormality,116,Yes,4.9,Upsloping,Fixed Defect,1
+25446,57,Female,Atypical Angina,164,214,1,Left Ventricular Hypertrophy,182,No,1.4,Downsloping,Fixed Defect,1
+3768,39,Male,Asymptomatic,88,419,0,Normal,166,Yes,4.8,Flat,Fixed Defect,1
+1258,74,Female,Typical Angina,102,554,1,Normal,134,No,3.8,Downsloping,Reversible Defect,1
+16571,27,Female,Atypical Angina,165,249,0,ST-T Wave Abnormality,88,Yes,0.1,Flat,Normal,1
+37270,72,Female,Typical Angina,127,482,0,Normal,118,Yes,5.7,Downsloping,Reversible Defect,1
+47001,74,Male,Non-Anginal Pain,164,594,1,ST-T Wave Abnormality,92,Yes,0.8,Upsloping,Normal,1
+25812,53,Male,Atypical Angina,94,241,0,ST-T Wave Abnormality,86,No,5.6,Flat,Reversible Defect,1
+42723,75,Female,Non-Anginal Pain,159,445,0,ST-T Wave Abnormality,128,Yes,5.7,Flat,Normal,1
+14409,40,Female,Atypical Angina,129,316,0,ST-T Wave Abnormality,198,No,1.4,Downsloping,Normal,0
+13289,31,Male,Non-Anginal Pain,87,389,0,Normal,186,No,0.7,Downsloping,Normal,0
+17936,25,Female,Atypical Angina,126,388,0,Normal,132,Yes,2.5,Flat,Reversible Defect,1
+26828,56,Male,Atypical Angina,178,581,0,ST-T Wave Abnormality,103,No,3.6,Flat,Normal,1
+40090,36,Male,Non-Anginal Pain,122,261,1,Left Ventricular Hypertrophy,93,No,3.7,Upsloping,Reversible Defect,1
+9897,23,Male,Asymptomatic,178,592,0,Left Ventricular Hypertrophy,184,No,3.7,Upsloping,Normal,1
+31855,73,Female,Typical Angina,175,250,1,Normal,177,Yes,4.1,Flat,Fixed Defect,1
+3928,45,Female,Non-Anginal Pain,179,194,0,Normal,122,Yes,2.3,Downsloping,Fixed Defect,1
+30977,40,Male,Typical Angina,137,430,0,Normal,89,No,5.5,Downsloping,Reversible Defect,0
+20122,43,Female,Asymptomatic,165,192,0,ST-T Wave Abnormality,174,No,3.5,Upsloping,Normal,0
+125,83,Female,Non-Anginal Pain,118,477,1,ST-T Wave Abnormality,188,Yes,3.3,Flat,Normal,1
+35229,71,Female,Non-Anginal Pain,196,294,0,Normal,178,No,4.9,Upsloping,Normal,1
+47106,68,Male,Typical Angina,105,254,1,ST-T Wave Abnormality,115,No,5.4,Flat,Fixed Defect,1
+10489,89,Female,Typical Angina,131,490,0,Normal,186,Yes,1.4,Upsloping,Normal,1
+50940,36,Male,Non-Anginal Pain,112,249,0,Left Ventricular Hypertrophy,117,No,3.7,Downsloping,Fixed Defect,0
+1261,69,Male,Non-Anginal Pain,190,548,1,ST-T Wave Abnormality,154,Yes,2.2,Downsloping,Fixed Defect,1
+9643,33,Female,Asymptomatic,122,125,0,ST-T Wave Abnormality,169,Yes,2.8,Upsloping,Reversible Defect,0
+53274,23,Male,Typical Angina,179,310,1,Left Ventricular Hypertrophy,194,No,5.1,Flat,Reversible Defect,1
+17704,78,Male,Non-Anginal Pain,145,472,1,ST-T Wave Abnormality,113,No,5.7,Downsloping,Reversible Defect,1
+37080,54,Female,Non-Anginal Pain,189,597,0,Normal,81,Yes,0.6,Downsloping,Reversible Defect,1
+11021,35,Male,Atypical Angina,141,180,0,ST-T Wave Abnormality,125,No,3.4,Flat,Normal,0
+40391,76,Male,Typical Angina,92,255,0,Left Ventricular Hypertrophy,161,No,1.3,Flat,Fixed Defect,0
+18828,71,Male,Non-Anginal Pain,156,282,1,Left Ventricular Hypertrophy,66,No,3.4,Flat,Normal,1
+47859,68,Male,Asymptomatic,157,493,1,Normal,129,No,2.6,Downsloping,Normal,1
+11983,32,Female,Non-Anginal Pain,192,388,1,Normal,106,No,6.4,Flat,Normal,1
+14403,83,Female,Asymptomatic,149,512,0,Left Ventricular Hypertrophy,189,No,3.9,Downsloping,Normal,1
+53433,63,Male,Non-Anginal Pain,127,520,1,Normal,180,Yes,4.1,Upsloping,Normal,1
+17614,61,Male,Atypical Angina,171,415,0,Normal,74,Yes,1.4,Flat,Normal,1
+51529,22,Female,Atypical Angina,87,193,0,ST-T Wave Abnormality,198,Yes,1.6,Upsloping,Fixed Defect,0
+10710,33,Male,Typical Angina,111,297,1,Normal,101,Yes,1.7,Flat,Reversible Defect,1
+38159,58,Male,Atypical Angina,184,563,0,ST-T Wave Abnormality,117,No,5.7,Upsloping,Reversible Defect,1
+27033,86,Female,Asymptomatic,146,559,0,Left Ventricular Hypertrophy,124,Yes,1.9,Upsloping,Normal,1
+52949,38,Male,Non-Anginal Pain,148,332,0,Left Ventricular Hypertrophy,176,Yes,2.9,Upsloping,Normal,1
+37519,33,Female,Atypical Angina,99,545,1,Normal,167,No,5.3,Upsloping,Normal,1
+36481,38,Female,Typical Angina,107,377,1,Left Ventricular Hypertrophy,170,Yes,5.3,Downsloping,Fixed Defect,1
+39579,28,Male,Non-Anginal Pain,188,118,0,ST-T Wave Abnormality,136,Yes,0.3,Upsloping,Fixed Defect,0
+21962,35,Male,Asymptomatic,109,310,0,ST-T Wave Abnormality,152,No,6.1,Upsloping,Normal,0
+27799,41,Female,Non-Anginal Pain,100,436,1,Left Ventricular Hypertrophy,89,No,3.0,Upsloping,Normal,1
+18182,53,Female,Asymptomatic,80,348,1,ST-T Wave Abnormality,96,Yes,1.2,Downsloping,Fixed Defect,1
+24669,41,Female,Atypical Angina,109,528,0,Left Ventricular Hypertrophy,87,No,2.1,Flat,Normal,0
+53292,51,Male,Atypical Angina,128,146,0,Normal,199,No,6.3,Upsloping,Reversible Defect,0
+12450,66,Female,Asymptomatic,102,179,0,Left Ventricular Hypertrophy,85,Yes,3.5,Flat,Fixed Defect,1
+10309,77,Female,Atypical Angina,87,406,1,ST-T Wave Abnormality,121,Yes,3.9,Flat,Reversible Defect,1
+7045,40,Male,Non-Anginal Pain,124,482,1,Normal,156,Yes,1.6,Downsloping,Reversible Defect,1
+12479,57,Female,Asymptomatic,185,238,0,ST-T Wave Abnormality,168,No,5.3,Downsloping,Fixed Defect,1
+51098,89,Female,Typical Angina,152,289,0,ST-T Wave Abnormality,108,No,5.3,Flat,Reversible Defect,1
+23876,44,Male,Atypical Angina,146,573,1,Left Ventricular Hypertrophy,188,No,2.7,Downsloping,Reversible Defect,1
+39797,30,Male,Asymptomatic,153,127,1,ST-T Wave Abnormality,123,Yes,6.2,Flat,Normal,1
+29061,62,Female,Atypical Angina,115,155,0,Left Ventricular Hypertrophy,125,No,1.9,Flat,Reversible Defect,0
+1673,55,Male,Atypical Angina,188,349,0,Normal,134,No,3.2,Upsloping,Fixed Defect,1
+32362,29,Male,Atypical Angina,167,528,1,Left Ventricular Hypertrophy,179,No,3.5,Downsloping,Normal,1
+22928,53,Female,Non-Anginal Pain,108,365,1,Normal,190,Yes,0.3,Flat,Normal,1
+26668,31,Female,Non-Anginal Pain,153,450,1,Left Ventricular Hypertrophy,119,No,3.6,Upsloping,Fixed Defect,1
+38331,46,Female,Atypical Angina,186,557,1,Normal,83,No,3.8,Upsloping,Normal,1
+14040,22,Female,Atypical Angina,84,329,1,Left Ventricular Hypertrophy,143,Yes,5.8,Upsloping,Reversible Defect,1
+46957,47,Male,Non-Anginal Pain,97,311,1,Normal,123,No,2.4,Downsloping,Fixed Defect,1
+50845,89,Female,Asymptomatic,88,301,1,ST-T Wave Abnormality,190,Yes,3.9,Downsloping,Reversible Defect,1
+8730,67,Female,Typical Angina,151,502,1,ST-T Wave Abnormality,105,No,3.8,Upsloping,Normal,1
+15153,37,Female,Non-Anginal Pain,194,314,1,ST-T Wave Abnormality,145,No,4.7,Upsloping,Reversible Defect,1
+24999,20,Male,Asymptomatic,192,460,1,ST-T Wave Abnormality,151,No,5.9,Flat,Reversible Defect,1
+3563,71,Male,Atypical Angina,192,454,0,ST-T Wave Abnormality,148,Yes,6.1,Upsloping,Normal,1
+7375,66,Female,Non-Anginal Pain,151,215,0,ST-T Wave Abnormality,103,No,2.5,Upsloping,Fixed Defect,1
+50580,34,Male,Typical Angina,153,225,1,Normal,165,Yes,4.7,Upsloping,Normal,1
+7729,59,Female,Non-Anginal Pain,185,173,0,Left Ventricular Hypertrophy,61,No,0.9,Downsloping,Normal,0
+7679,65,Female,Asymptomatic,105,274,1,Left Ventricular Hypertrophy,76,Yes,3.0,Flat,Normal,1
+44413,29,Female,Typical Angina,192,527,0,ST-T Wave Abnormality,123,Yes,3.2,Flat,Reversible Defect,1
+54170,40,Female,Asymptomatic,171,187,1,Left Ventricular Hypertrophy,95,Yes,4.5,Upsloping,Fixed Defect,1
+45177,86,Male,Asymptomatic,196,502,0,ST-T Wave Abnormality,124,Yes,1.2,Downsloping,Fixed Defect,1
+30131,37,Female,Non-Anginal Pain,121,171,1,Normal,132,No,3.8,Upsloping,Fixed Defect,0
+23379,32,Male,Typical Angina,130,441,0,Left Ventricular Hypertrophy,93,No,3.3,Downsloping,Reversible Defect,0
+23414,22,Male,Asymptomatic,143,295,1,Left Ventricular Hypertrophy,110,No,1.9,Upsloping,Fixed Defect,1
+18829,19,Male,Atypical Angina,113,492,1,ST-T Wave Abnormality,137,Yes,6.1,Downsloping,Normal,1
+27120,41,Male,Asymptomatic,139,371,0,ST-T Wave Abnormality,171,Yes,5.6,Flat,Fixed Defect,1
+34141,29,Male,Typical Angina,174,451,1,Left Ventricular Hypertrophy,168,No,4.8,Upsloping,Reversible Defect,1
+44547,48,Male,Atypical Angina,144,441,0,ST-T Wave Abnormality,140,No,3.7,Flat,Reversible Defect,1
+48418,66,Female,Non-Anginal Pain,116,390,1,Normal,137,No,3.9,Flat,Reversible Defect,1
+32469,46,Female,Typical Angina,147,314,1,ST-T Wave Abnormality,127,No,0.6,Downsloping,Normal,1
+12228,85,Male,Typical Angina,148,425,0,Left Ventricular Hypertrophy,102,No,2.4,Flat,Reversible Defect,1
+29847,70,Female,Atypical Angina,199,458,0,Left Ventricular Hypertrophy,108,Yes,4.7,Upsloping,Normal,1
+13439,84,Male,Atypical Angina,96,211,1,Left Ventricular Hypertrophy,182,No,1.2,Flat,Reversible Defect,0
+53934,37,Female,Typical Angina,193,295,1,Left Ventricular Hypertrophy,148,Yes,5.6,Downsloping,Normal,1
+49026,80,Male,Asymptomatic,168,294,1,Normal,175,Yes,3.9,Downsloping,Normal,1
+49569,89,Male,Typical Angina,99,565,0,ST-T Wave Abnormality,156,No,3.0,Flat,Reversible Defect,1
+41257,83,Male,Asymptomatic,98,422,1,Normal,101,Yes,4.5,Upsloping,Fixed Defect,1
+52172,30,Female,Asymptomatic,120,137,0,Left Ventricular Hypertrophy,97,Yes,2.9,Flat,Normal,0
+28315,60,Female,Typical Angina,90,362,1,Left Ventricular Hypertrophy,154,Yes,3.9,Upsloping,Normal,1
+11059,37,Male,Atypical Angina,101,334,1,Left Ventricular Hypertrophy,62,No,2.3,Downsloping,Normal,1
+8611,45,Female,Asymptomatic,151,409,1,Left Ventricular Hypertrophy,192,Yes,0.8,Downsloping,Normal,1
+6457,84,Female,Typical Angina,191,423,0,Left Ventricular Hypertrophy,125,Yes,3.3,Downsloping,Normal,1
+3538,81,Male,Asymptomatic,156,127,1,ST-T Wave Abnormality,96,No,2.5,Downsloping,Fixed Defect,1
+26512,43,Female,Atypical Angina,145,237,0,ST-T Wave Abnormality,96,Yes,6.5,Upsloping,Reversible Defect,1
+19834,86,Female,Typical Angina,105,315,1,ST-T Wave Abnormality,65,No,5.3,Downsloping,Fixed Defect,1
+10103,22,Male,Non-Anginal Pain,170,506,1,Left Ventricular Hypertrophy,195,No,3.6,Downsloping,Reversible Defect,1
+51027,83,Female,Non-Anginal Pain,135,155,1,Left Ventricular Hypertrophy,101,No,5.1,Flat,Fixed Defect,1
+41403,21,Male,Asymptomatic,109,367,0,Left Ventricular Hypertrophy,134,Yes,4.4,Flat,Fixed Defect,1
+41443,72,Female,Non-Anginal Pain,104,228,0,Normal,152,Yes,3.5,Downsloping,Reversible Defect,1
+24463,67,Male,Atypical Angina,132,577,1,Left Ventricular Hypertrophy,185,No,0.4,Downsloping,Normal,1
+24610,83,Female,Atypical Angina,88,240,0,Left Ventricular Hypertrophy,83,Yes,3.6,Downsloping,Normal,1
+53604,52,Female,Asymptomatic,130,241,0,Normal,75,No,1.8,Upsloping,Fixed Defect,0
+46285,76,Male,Atypical Angina,147,437,0,Left Ventricular Hypertrophy,194,Yes,3.3,Upsloping,Fixed Defect,1
+3755,25,Male,Non-Anginal Pain,113,510,0,ST-T Wave Abnormality,136,Yes,1.1,Downsloping,Reversible Defect,0
+33293,54,Male,Non-Anginal Pain,80,547,1,ST-T Wave Abnormality,187,No,2.7,Downsloping,Reversible Defect,1
+42353,30,Female,Atypical Angina,130,494,0,Normal,150,No,5.0,Upsloping,Reversible Defect,0
+19622,28,Female,Typical Angina,167,475,1,ST-T Wave Abnormality,150,No,2.1,Upsloping,Fixed Defect,1
+39326,61,Male,Typical Angina,163,433,1,Left Ventricular Hypertrophy,113,No,2.2,Upsloping,Fixed Defect,1
+49011,75,Female,Asymptomatic,80,551,0,ST-T Wave Abnormality,86,Yes,1.6,Upsloping,Fixed Defect,1
+25686,51,Female,Asymptomatic,179,250,1,ST-T Wave Abnormality,166,No,5.4,Downsloping,Fixed Defect,1
+36074,60,Male,Asymptomatic,108,514,1,ST-T Wave Abnormality,101,No,5.9,Flat,Reversible Defect,1
+39836,51,Male,Asymptomatic,157,101,0,ST-T Wave Abnormality,106,Yes,5.3,Downsloping,Fixed Defect,1
+27156,27,Male,Asymptomatic,153,249,0,ST-T Wave Abnormality,183,No,5.9,Downsloping,Fixed Defect,1
+33659,39,Female,Typical Angina,120,398,0,ST-T Wave Abnormality,110,Yes,6.4,Downsloping,Normal,1
+2198,53,Female,Non-Anginal Pain,199,407,0,Left Ventricular Hypertrophy,192,Yes,4.2,Flat,Normal,1
+11966,59,Female,Asymptomatic,120,599,1,Normal,140,Yes,5.0,Downsloping,Fixed Defect,1
+33902,58,Male,Atypical Angina,101,397,1,Normal,92,No,2.3,Downsloping,Normal,1
+8105,37,Male,Typical Angina,151,354,1,Normal,200,No,3.9,Downsloping,Fixed Defect,1
+54827,58,Female,Asymptomatic,132,249,1,Left Ventricular Hypertrophy,163,No,5.1,Flat,Fixed Defect,1
+18244,30,Female,Asymptomatic,94,332,0,Left Ventricular Hypertrophy,174,No,1.5,Flat,Normal,0
+24042,50,Female,Asymptomatic,129,118,0,Normal,122,No,0.4,Upsloping,Fixed Defect,0
+23214,61,Female,Non-Anginal Pain,163,184,1,Normal,78,Yes,6.0,Upsloping,Fixed Defect,1
+3874,74,Female,Asymptomatic,191,481,0,Left Ventricular Hypertrophy,156,Yes,1.8,Upsloping,Normal,1
+18845,52,Male,Typical Angina,121,288,1,ST-T Wave Abnormality,96,No,0.1,Downsloping,Reversible Defect,1
+32285,46,Male,Typical Angina,133,169,1,ST-T Wave Abnormality,151,No,2.0,Flat,Reversible Defect,0
+3675,19,Female,Asymptomatic,149,480,0,Normal,105,No,4.5,Upsloping,Reversible Defect,1
+5199,65,Female,Typical Angina,139,231,0,ST-T Wave Abnormality,61,Yes,2.6,Flat,Normal,1
+5840,87,Male,Atypical Angina,185,157,0,Left Ventricular Hypertrophy,117,No,5.6,Upsloping,Fixed Defect,1
+14985,22,Male,Non-Anginal Pain,99,237,0,Left Ventricular Hypertrophy,107,No,4.9,Upsloping,Fixed Defect,0
+28274,83,Male,Typical Angina,141,463,1,ST-T Wave Abnormality,143,No,1.2,Upsloping,Normal,1
+26557,67,Female,Non-Anginal Pain,155,181,0,ST-T Wave Abnormality,73,Yes,5.0,Downsloping,Normal,1
+49730,43,Female,Non-Anginal Pain,81,148,1,Left Ventricular Hypertrophy,101,Yes,5.2,Downsloping,Fixed Defect,1
+25148,22,Female,Asymptomatic,88,373,0,Left Ventricular Hypertrophy,108,Yes,1.0,Upsloping,Fixed Defect,0
+44571,25,Male,Non-Anginal Pain,192,119,1,Normal,90,No,0.9,Downsloping,Normal,0
+26725,30,Male,Non-Anginal Pain,186,330,1,ST-T Wave Abnormality,81,No,5.3,Downsloping,Fixed Defect,1
+36769,55,Female,Atypical Angina,160,588,1,Left Ventricular Hypertrophy,118,Yes,5.6,Flat,Reversible Defect,1
+43677,39,Female,Non-Anginal Pain,118,135,1,Left Ventricular Hypertrophy,195,No,5.4,Upsloping,Reversible Defect,0
+26202,84,Female,Typical Angina,152,110,1,Normal,135,Yes,2.9,Downsloping,Normal,1
+15480,31,Female,Typical Angina,147,466,1,Normal,79,Yes,2.7,Upsloping,Normal,1
+54534,27,Female,Typical Angina,103,451,1,Normal,64,Yes,0.5,Upsloping,Reversible Defect,1
+25295,18,Male,Non-Anginal Pain,101,517,1,Normal,102,Yes,0.5,Flat,Normal,1
+10466,40,Male,Typical Angina,182,134,1,ST-T Wave Abnormality,83,No,6.3,Flat,Normal,1
+47693,33,Female,Asymptomatic,150,430,0,Left Ventricular Hypertrophy,96,No,1.5,Flat,Normal,0
+38407,83,Male,Non-Anginal Pain,110,373,1,Normal,114,No,3.4,Upsloping,Reversible Defect,1
+37853,81,Female,Atypical Angina,116,273,1,Left Ventricular Hypertrophy,111,Yes,3.9,Flat,Fixed Defect,1
+32908,86,Female,Non-Anginal Pain,123,170,0,Left Ventricular Hypertrophy,102,Yes,1.7,Upsloping,Reversible Defect,0
+30937,68,Female,Typical Angina,185,119,1,ST-T Wave Abnormality,158,No,4.5,Downsloping,Reversible Defect,1
+23275,31,Male,Atypical Angina,145,324,1,ST-T Wave Abnormality,183,Yes,2.3,Flat,Reversible Defect,1
+459,33,Male,Typical Angina,169,537,1,Left Ventricular Hypertrophy,176,Yes,4.2,Flat,Reversible Defect,1
+41929,80,Male,Atypical Angina,140,562,1,Left Ventricular Hypertrophy,62,No,0.6,Flat,Reversible Defect,1
+13468,63,Female,Non-Anginal Pain,185,148,1,Normal,85,Yes,3.4,Upsloping,Fixed Defect,1
+12517,80,Male,Typical Angina,155,156,0,Normal,98,No,4.2,Downsloping,Fixed Defect,1
+21730,22,Male,Atypical Angina,187,152,1,ST-T Wave Abnormality,115,Yes,0.4,Flat,Normal,1
+33296,20,Female,Typical Angina,147,260,0,Left Ventricular Hypertrophy,139,No,6.5,Downsloping,Normal,1
+36519,63,Female,Non-Anginal Pain,129,551,1,Normal,196,Yes,4.8,Flat,Reversible Defect,1
+40923,62,Female,Non-Anginal Pain,181,142,1,ST-T Wave Abnormality,141,No,2.1,Downsloping,Reversible Defect,1
+37082,36,Female,Atypical Angina,140,239,0,Left Ventricular Hypertrophy,150,Yes,4.8,Downsloping,Reversible Defect,0
+5876,70,Female,Asymptomatic,95,134,0,Left Ventricular Hypertrophy,201,Yes,3.3,Downsloping,Reversible Defect,1
+48291,75,Female,Non-Anginal Pain,165,470,0,Left Ventricular Hypertrophy,196,No,0.3,Downsloping,Fixed Defect,1
+45633,37,Female,Non-Anginal Pain,157,366,0,Normal,72,Yes,3.6,Downsloping,Reversible Defect,1
+23798,55,Female,Non-Anginal Pain,132,253,0,Normal,105,No,6.3,Downsloping,Reversible Defect,1
+17653,38,Female,Non-Anginal Pain,100,347,1,Normal,189,No,3.3,Upsloping,Reversible Defect,1
+51353,42,Female,Asymptomatic,157,448,0,Normal,169,No,0.9,Upsloping,Fixed Defect,0
+26516,25,Male,Atypical Angina,144,160,1,ST-T Wave Abnormality,139,No,5.3,Flat,Reversible Defect,1
+52964,42,Male,Asymptomatic,180,305,1,Normal,65,Yes,0.8,Flat,Fixed Defect,1
+11697,44,Male,Typical Angina,93,191,0,ST-T Wave Abnormality,116,Yes,5.6,Downsloping,Reversible Defect,0
+27969,42,Male,Atypical Angina,156,201,1,Left Ventricular Hypertrophy,108,Yes,5.4,Flat,Reversible Defect,1
+50751,90,Female,Atypical Angina,114,365,0,Normal,97,No,4.8,Upsloping,Reversible Defect,1
+41238,19,Female,Non-Anginal Pain,148,346,0,Left Ventricular Hypertrophy,69,Yes,6.0,Upsloping,Normal,1
+31501,74,Female,Typical Angina,144,459,0,Normal,65,No,0.9,Flat,Reversible Defect,1
+41680,45,Male,Non-Anginal Pain,87,101,1,ST-T Wave Abnormality,161,Yes,5.2,Flat,Reversible Defect,1
+11101,90,Female,Non-Anginal Pain,80,534,0,Left Ventricular Hypertrophy,176,No,3.8,Flat,Reversible Defect,1
+46373,52,Female,Asymptomatic,87,369,0,ST-T Wave Abnormality,85,No,2.8,Upsloping,Fixed Defect,1
+30256,66,Male,Asymptomatic,171,469,0,ST-T Wave Abnormality,145,No,4.0,Downsloping,Fixed Defect,1
+6459,47,Female,Non-Anginal Pain,193,122,0,Normal,173,No,1.8,Upsloping,Fixed Defect,0
+32599,38,Female,Atypical Angina,110,291,1,ST-T Wave Abnormality,178,No,4.2,Flat,Fixed Defect,1
+18016,57,Female,Atypical Angina,83,306,0,Normal,156,Yes,5.6,Upsloping,Fixed Defect,1
+13404,45,Female,Atypical Angina,87,245,1,Left Ventricular Hypertrophy,142,No,3.3,Downsloping,Fixed Defect,1
+4605,77,Male,Typical Angina,154,266,0,Left Ventricular Hypertrophy,159,Yes,2.9,Upsloping,Normal,1
+7545,86,Female,Typical Angina,200,377,0,Left Ventricular Hypertrophy,163,No,5.7,Downsloping,Fixed Defect,1
+54819,18,Male,Non-Anginal Pain,146,395,0,Normal,112,Yes,3.6,Upsloping,Fixed Defect,1
+21903,69,Male,Typical Angina,198,271,1,Normal,169,Yes,4.0,Upsloping,Normal,1
+1354,30,Female,Non-Anginal Pain,123,561,0,ST-T Wave Abnormality,111,Yes,0.7,Downsloping,Fixed Defect,0
+52332,86,Male,Typical Angina,95,418,1,Left Ventricular Hypertrophy,190,Yes,1.0,Downsloping,Normal,1
+24345,85,Female,Asymptomatic,122,361,1,ST-T Wave Abnormality,87,Yes,4.3,Downsloping,Normal,1
+15730,30,Female,Asymptomatic,135,182,1,Left Ventricular Hypertrophy,102,Yes,6.3,Downsloping,Fixed Defect,1
+52068,25,Female,Typical Angina,80,272,0,Left Ventricular Hypertrophy,92,Yes,4.6,Upsloping,Fixed Defect,1
+35175,58,Female,Atypical Angina,150,202,0,Normal,170,No,3.3,Downsloping,Normal,1
+6915,57,Female,Typical Angina,180,121,1,ST-T Wave Abnormality,134,Yes,2.9,Flat,Fixed Defect,1
+3613,89,Female,Typical Angina,170,113,0,Normal,171,No,6.1,Downsloping,Normal,1
+16839,24,Male,Atypical Angina,126,360,1,Left Ventricular Hypertrophy,141,No,6.4,Downsloping,Fixed Defect,1
+163,30,Male,Non-Anginal Pain,91,170,1,Normal,79,Yes,0.2,Flat,Normal,0
+30962,28,Female,Non-Anginal Pain,127,196,0,Normal,132,No,4.1,Downsloping,Normal,0
+54679,74,Female,Asymptomatic,166,407,1,Left Ventricular Hypertrophy,142,Yes,2.0,Flat,Fixed Defect,1
+19227,55,Female,Non-Anginal Pain,98,253,0,Normal,83,Yes,2.3,Downsloping,Reversible Defect,1
+30721,48,Male,Typical Angina,168,582,1,Normal,175,Yes,2.9,Downsloping,Normal,1
+4964,82,Female,Atypical Angina,144,112,0,Normal,153,Yes,2.7,Flat,Reversible Defect,1
+53564,57,Male,Non-Anginal Pain,141,543,1,Left Ventricular Hypertrophy,165,Yes,2.4,Downsloping,Normal,1
+27405,48,Male,Typical Angina,143,322,1,ST-T Wave Abnormality,173,Yes,2.1,Upsloping,Fixed Defect,1
+19339,26,Male,Typical Angina,172,291,0,ST-T Wave Abnormality,188,No,6.3,Downsloping,Reversible Defect,1
+47014,72,Male,Asymptomatic,192,450,0,Normal,86,Yes,6.2,Flat,Normal,1
+46949,56,Male,Typical Angina,127,409,1,Normal,105,Yes,3.5,Flat,Fixed Defect,1
+33523,26,Female,Non-Anginal Pain,143,329,0,Normal,164,No,2.5,Flat,Fixed Defect,1
+48803,87,Female,Non-Anginal Pain,140,567,0,Normal,77,No,0.4,Upsloping,Reversible Defect,0
+23173,56,Female,Typical Angina,197,304,0,Normal,118,Yes,5.7,Flat,Normal,1
